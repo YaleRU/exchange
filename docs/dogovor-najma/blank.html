@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Договор найма жилого помещения — пустой бланк</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 16mm;
+    }
+
+    :root {
+      --ink: #111;
+      --muted: #444;
+      --line: #222;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0 auto;
+      max-width: 210mm;
+      padding: 16mm 14mm 24mm;
+      color: var(--ink);
+      font-family: "Times New Roman", Times, "Liberation Serif", serif;
+      font-size: 12pt;
+      line-height: 1.35;
+      background: #f3f1ec;
+    }
+
+    .sheet {
+      background: #fff;
+      padding: 18mm 16mm;
+      box-shadow: 0 1px 8px rgba(0, 0, 0, 0.12);
+    }
+
+    h1 {
+      margin: 0 0 14pt;
+      font-size: 16pt;
+      font-weight: 700;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 14pt;
+    }
+
+    .meta div {
+      flex: 1;
+    }
+
+    .meta .right {
+      text-align: right;
+    }
+
+    .blank,
+    .line {
+      display: inline-block;
+      min-width: 4em;
+      border-bottom: 1px solid var(--line);
+      vertical-align: baseline;
+    }
+
+    .blank.w-sm { min-width: 3em; }
+    .blank.w-md { min-width: 8em; }
+    .blank.w-lg { min-width: 14em; }
+    .blank.w-xl { min-width: 22em; }
+    .blank.w-full {
+      display: block;
+      width: 100%;
+      min-height: 1.35em;
+      margin: 2pt 0 6pt;
+    }
+
+    .fill-lines {
+      margin: 4pt 0 8pt;
+    }
+
+    .fill-lines .blank.w-full + .blank.w-full {
+      margin-top: 0;
+    }
+
+    h2 {
+      margin: 14pt 0 6pt;
+      font-size: 12pt;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    p {
+      margin: 0 0 6pt;
+      text-align: justify;
+      text-indent: 1.25em;
+    }
+
+    p.no-indent {
+      text-indent: 0;
+    }
+
+    ol.clauses {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    ol.clauses > li {
+      margin: 0 0 6pt;
+      text-align: justify;
+    }
+
+    ol.sub {
+      margin: 4pt 0 0;
+      padding-left: 1.5em;
+      list-style: none;
+    }
+
+    ol.sub > li {
+      margin: 0 0 4pt;
+      text-align: justify;
+    }
+
+    .utils {
+      margin: 4pt 0 8pt 1.5em;
+    }
+
+    .utils div {
+      margin: 0 0 3pt;
+    }
+
+    .sig-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18pt;
+      margin-top: 10pt;
+    }
+
+    .sig-block h3 {
+      margin: 0 0 8pt;
+      font-size: 12pt;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .sig-block .row {
+      margin: 0 0 8pt;
+    }
+
+    .sig-block .label {
+      display: block;
+      font-size: 10pt;
+      color: var(--muted);
+      margin-bottom: 2pt;
+    }
+
+    .hint {
+      margin: 0 0 14pt;
+      padding: 8pt 10pt;
+      border: 1px solid #ccc;
+      background: #fafafa;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 9.5pt;
+      line-height: 1.4;
+      color: #333;
+    }
+
+    .hint strong {
+      display: block;
+      margin-bottom: 4pt;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+        max-width: none;
+      }
+
+      .sheet {
+        box-shadow: none;
+        padding: 0;
+      }
+
+      .hint {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <p class="hint no-indent">
+      <strong>Пустой бланк (образец)</strong>
+      Ручные записи с фотографий убраны. Заполните поля на линиях. При печати подсказка скрывается.
+      Это не юридическая консультация — перед подписанием при необходимости сверьте формулировки с юристом.
+    </p>
+
+    <h1>Договор найма жилого помещения</h1>
+
+    <div class="meta">
+      <div>
+        г. <span class="blank w-lg"></span>
+      </div>
+      <div class="right">
+        «<span class="blank w-sm"></span>»
+        <span class="blank w-md"></span>
+        20<span class="blank w-sm"></span> г.
+      </div>
+    </div>
+
+    <p class="no-indent">
+      <strong>Наймодатель:</strong>
+    </p>
+    <div class="fill-lines">
+      <span class="blank w-full"></span>
+      <span class="blank w-full"></span>
+      <span class="blank w-full"></span>
+    </div>
+    <p class="no-indent" style="font-size: 10pt; color: var(--muted); text-indent: 0; margin-top: -4pt;">
+      (ФИО полностью; паспорт: серия, номер, кем и когда выдан, код подразделения; адрес регистрации)
+    </p>
+
+    <p class="no-indent">
+      именуемый(ая) в дальнейшем «Наймодатель», с одной стороны, и
+    </p>
+
+    <p class="no-indent">
+      <strong>Наниматель:</strong>
+    </p>
+    <div class="fill-lines">
+      <span class="blank w-full"></span>
+      <span class="blank w-full"></span>
+      <span class="blank w-full"></span>
+    </div>
+    <p class="no-indent" style="font-size: 10pt; color: var(--muted); text-indent: 0; margin-top: -4pt;">
+      (ФИО полностью; паспорт: серия, номер, кем и когда выдан, код подразделения; адрес регистрации)
+    </p>
+
+    <p class="no-indent">
+      именуемый(ая) в дальнейшем «Наниматель», с другой стороны, совместно именуемые «Стороны»,
+      заключили настоящий Договор о нижеследующем:
+    </p>
+
+    <h2>1. Предмет договора</h2>
+    <ol class="clauses">
+      <li>
+        <strong>1.1.</strong> Наймодатель предоставляет Нанимателю во временное владение и пользование
+        за плату жилое помещение (квартиру), расположенное по адресу:
+        <span class="blank w-full"></span>
+        общей площадью <span class="blank w-md"></span> кв. м
+        (далее — «Помещение»), для проживания.
+      </li>
+      <li>
+        <strong>1.2.</strong> Право Наймодателя сдавать Помещение внаём подтверждается документом:
+        <span class="blank w-full"></span>
+        <span class="blank w-full"></span>
+      </li>
+      <li>
+        <strong>1.3.</strong> Помещение передаётся Нанимателю с мебелью и техникой согласно
+        Акту приёма-передачи (Приложение №&nbsp;1), являющемуся неотъемлемой частью настоящего Договора.
+      </li>
+      <li>
+        <strong>1.4.</strong> Помещение предназначено исключительно для проживания Нанимателя
+        (и лиц, указанных в п.&nbsp;1.5, при их наличии). Использование Помещения в иных целях не допускается.
+      </li>
+      <li>
+        <strong>1.5.</strong> Вместе с Нанимателем в Помещении будут проживать:
+        <span class="blank w-full"></span>
+        <span class="blank w-full"></span>
+        (ФИО, паспортные данные; при отсутствии — указать «не проживают»).
+      </li>
+    </ol>
+
+    <h2>2. Права и обязанности наймодателя</h2>
+    <ol class="clauses">
+      <li>
+        <strong>2.1.</strong> Наймодатель обязуется:
+      </li>
+    </ol>
+    <ol class="sub">
+      <li>
+        <strong>2.1.1.</strong> Передать Нанимателю Помещение в состоянии, пригодном для проживания,
+        по Акту приёма-передачи в срок не позднее
+        «<span class="blank w-sm"></span>»
+        <span class="blank w-md"></span>
+        20<span class="blank w-sm"></span> г.
+      </li>
+      <li>
+        <strong>2.1.2.</strong> Не чинить препятствий Нанимателю в пользовании Помещением
+        при условии соблюдения им условий настоящего Договора.
+      </li>
+      <li>
+        <strong>2.1.3.</strong> Производить за свой счёт капитальный ремонт Помещения
+        (если иное не согласовано Сторонами письменно).
+      </li>
+      <li>
+        <strong>2.1.4.</strong> Своевременно производить расчёты по платежам, возложенным на Наймодателя
+        настоящим Договором.
+      </li>
+    </ol>
+    <ol class="clauses">
+      <li>
+        <strong>2.2.</strong> Наймодатель вправе проверять состояние Помещения не чаще
+        <span class="blank w-sm"></span> раз(а) в месяц
+        в согласованное с Нанимателем время, а при аварийных ситуациях — незамедлительно.
+      </li>
+    </ol>
+
+    <h2>3. Права и обязанности нанимателя</h2>
+    <ol class="clauses">
+      <li>
+        <strong>3.1.</strong> Наниматель обязуется:
+      </li>
+    </ol>
+    <ol class="sub">
+      <li>
+        <strong>3.1.1.</strong> Своевременно вносить плату за наём и иные платежи,
+        предусмотренные настоящим Договором.
+      </li>
+      <li>
+        <strong>3.1.2.</strong> Использовать Помещение только для проживания, соблюдать правила
+        пользования жилыми помещениями, правила пожарной безопасности и санитарные нормы.
+      </li>
+      <li>
+        <strong>3.1.3.</strong> Содержать Помещение, мебель и технику в исправном состоянии,
+        производить текущий ремонт за свой счёт (если порча вызвана действиями/бездействием Нанимателя
+        или проживающих с ним лиц).
+      </li>
+      <li>
+        <strong>3.1.4.</strong> Не производить переустройство и перепланировку Помещения
+        без письменного согласия Наймодателя.
+      </li>
+      <li>
+        <strong>3.1.5.</strong> Не сдавать Помещение в поднаём и не передавать права по Договору
+        третьим лицам без письменного согласия Наймодателя.
+      </li>
+      <li>
+        <strong>3.1.6.</strong> Не допускать проживание в Помещении лиц, не указанных в п.&nbsp;1.5,
+        свыше <span class="blank w-sm"></span> суток без письменного согласия Наймодателя.
+      </li>
+      <li>
+        <strong>3.1.7.</strong> Содержание животных:
+        <span class="blank w-lg"></span>
+        (разрешено / запрещено; при разрешении — какие).
+      </li>
+      <li>
+        <strong>3.1.8.</strong> Курение в Помещении:
+        <span class="blank w-lg"></span>
+        (разрешено / запрещено).
+      </li>
+      <li>
+        <strong>3.1.9.</strong> Соблюдать тишину в соответствии с действующим законодательством
+        и правилами дома.
+      </li>
+      <li>
+        <strong>3.1.10.</strong> По окончании срока найма возвратить Помещение, ключи, мебель и технику
+        по Акту возврата в состоянии не хуже, чем при передаче, с учётом нормального износа.
+      </li>
+    </ol>
+    <ol class="clauses">
+      <li>
+        <strong>3.2.</strong> Наниматель вправе требовать от Наймодателя устранения недостатков Помещения,
+        препятствующих проживанию, если они не были вызваны действиями Нанимателя.
+      </li>
+    </ol>
+
+    <h2>4. Платежи и порядок расчётов</h2>
+    <ol class="clauses">
+      <li>
+        <strong>4.1.</strong> Плата за наём Помещения составляет
+        <span class="blank w-md"></span>
+        (<span class="blank w-xl"></span>
+        рублей в месяц
+        (сумма цифрами и прописью).
+      </li>
+      <li>
+        <strong>4.2.</strong> Плата вносится Нанимателем ежемесячно не позднее
+        <span class="blank w-sm"></span> числа текущего / предшествующего / следующего месяца
+        (нужное подчеркнуть) наличными под расписку / безналично на реквизиты Наймодателя
+        (нужное подчеркнуть):
+        <span class="blank w-full"></span>
+      </li>
+      <li>
+        <strong>4.3.</strong> Коммунальные и иные платежи распределяются следующим образом
+        (указать «Наймодатель» или «Наниматель»):
+      </li>
+    </ol>
+    <div class="utils">
+      <div>Электроэнергия: <span class="blank w-lg"></span></div>
+      <div>Холодное / горячее водоснабжение и водоотведение: <span class="blank w-lg"></span></div>
+      <div>Отопление: <span class="blank w-lg"></span></div>
+      <div>Газ: <span class="blank w-lg"></span></div>
+      <div>Содержание жилого помещения / услуги УК (квартплата): <span class="blank w-lg"></span></div>
+      <div>Капитальный ремонт (взнос): <span class="blank w-lg"></span></div>
+      <div>Интернет / ТВ: <span class="blank w-lg"></span></div>
+      <div>Домофон / консьерж / охрана: <span class="blank w-lg"></span></div>
+      <div>Иное: <span class="blank w-xl"></span></div>
+    </div>
+    <ol class="clauses">
+      <li>
+        <strong>4.4.</strong> Показания приборов учёта на дату передачи Помещения фиксируются
+        в Акте приёма-передачи.
+      </li>
+    </ol>
+
+    <h2>5. Обеспечительный платёж (залог)</h2>
+    <ol class="clauses">
+      <li>
+        <strong>5.1.</strong> При подписании настоящего Договора Наниматель уплачивает Наймодателю
+        обеспечительный платёж в размере
+        <span class="blank w-md"></span>
+        <span class="blank w-xl"></span>
+        рублей
+        (сумма цифрами и прописью).
+      </li>
+      <li>
+        <strong>5.2.</strong> Обеспечительный платёж обеспечивает исполнение обязательств Нанимателя
+        по оплате найма, коммунальных платежей (в части, возложенной на Нанимателя) и возмещению ущерба
+        Помещению, мебели и технике.
+      </li>
+      <li>
+        <strong>5.3.</strong> При надлежащем исполнении обязательств обеспечительный платёж возвращается
+        Нанимателю в течение <span class="blank w-sm"></span> календарных дней после возврата Помещения
+        по Акту и погашения всех задолженностей, за вычетом сумм, подлежащих удержанию
+        в соответствии с п.&nbsp;5.2.
+      </li>
+      <li>
+        <strong>5.4.</strong> Обеспечительный платёж не является задатком и не засчитывается
+        в счёт платы за последний месяц найма, если Стороны не договорятся об ином письменно.
+      </li>
+    </ol>
+
+    <h2>6. Ответственность сторон</h2>
+    <ol class="clauses">
+      <li>
+        <strong>6.1.</strong> При просрочке внесения платы за наём Наниматель уплачивает неустойку
+        в размере <span class="blank w-sm"></span> % от суммы задолженности за каждый день просрочки,
+        но не более <span class="blank w-sm"></span> % от суммы задолженности.
+      </li>
+      <li>
+        <strong>6.2.</strong> Наниматель несёт ответственность за порчу Помещения, мебели и техники,
+        а также за ущерб, причинённый соседям и общему имуществу дома по вине Нанимателя
+        или проживающих с ним лиц.
+      </li>
+      <li>
+        <strong>6.3.</strong> Наймодатель отвечает за недостатки Помещения, препятствующие проживанию,
+        если они не были оговорены при заключении Договора и не могли быть обнаружены Нанимателем
+        при осмотре.
+      </li>
+      <li>
+        <strong>6.4.</strong> Уплата неустойки не освобождает Сторону от исполнения обязательств
+        по Договору.
+      </li>
+    </ol>
+
+    <h2>7. Срок действия, изменение и расторжение договора</h2>
+    <ol class="clauses">
+      <li>
+        <strong>7.1.</strong> Настоящий Договор заключён на срок с
+        «<span class="blank w-sm"></span>»
+        <span class="blank w-md"></span>
+        20<span class="blank w-sm"></span> г.
+        по
+        «<span class="blank w-sm"></span>»
+        <span class="blank w-md"></span>
+        20<span class="blank w-sm"></span> г.
+        (срок: <span class="blank w-md"></span> месяцев).
+      </li>
+      <li>
+        <strong>7.2.</strong> Изменения и дополнения к Договору действительны при оформлении
+        в письменной форме и подписании обеими Сторонами.
+      </li>
+      <li>
+        <strong>7.3.</strong> Наниматель вправе досрочно расторгнуть Договор, письменно предупредив
+        Наймодателя не менее чем за <span class="blank w-sm"></span> дней
+        и оплатив проживание по день фактического освобождения Помещения.
+      </li>
+      <li>
+        <strong>7.4.</strong> Наймодатель вправе требовать досрочного расторжения Договора
+        в судебном порядке по основаниям, предусмотренным Гражданским кодексом РФ
+        (в том числе при существенном нарушении условий Договора Нанимателем).
+      </li>
+      <li>
+        <strong>7.5.</strong> По истечении срока Договора он может быть продлён по письменному
+        соглашению Сторон. При отсутствии возражений Сторон и продолжении пользования Помещением
+        условия продления определяются соглашением Сторон / действующим законодательством.
+      </li>
+    </ol>
+
+    <h2>8. Заключительные положения</h2>
+    <ol class="clauses">
+      <li>
+        <strong>8.1.</strong> Настоящий Договор составлен в двух экземплярах, имеющих одинаковую
+        юридическую силу, по одному для каждой из Сторон.
+      </li>
+      <li>
+        <strong>8.2.</strong> Во всём, что не урегулировано настоящим Договором, Стороны руководствуются
+        действующим законодательством Российской Федерации.
+      </li>
+      <li>
+        <strong>8.3.</strong> Неотъемлемыми приложениями к Договору являются:
+        Приложение №&nbsp;1 — Акт приёма-передачи Помещения, мебели и техники;
+        Приложение №&nbsp;2 — (при необходимости)
+        <span class="blank w-lg"></span>.
+      </li>
+      <li>
+        <strong>8.4.</strong> Стороны подтверждают, что ознакомлены с условиями Договора,
+        понимают их и обязуются соблюдать.
+      </li>
+    </ol>
+
+    <h2>Реквизиты и подписи сторон</h2>
+    <div class="sig-grid">
+      <div class="sig-block">
+        <h3>Наймодатель</h3>
+        <div class="row">
+          <span class="label">ФИО</span>
+          <span class="blank w-full"></span>
+        </div>
+        <div class="row">
+          <span class="label">Паспорт</span>
+          <span class="blank w-full"></span>
+          <span class="blank w-full"></span>
+        </div>
+        <div class="row">
+          <span class="label">Адрес регистрации</span>
+          <span class="blank w-full"></span>
+          <span class="blank w-full"></span>
+        </div>
+        <div class="row">
+          <span class="label">Телефон</span>
+          <span class="blank w-full"></span>
+        </div>
+        <div class="row">
+          <span class="label">Подпись / дата</span>
+          <span class="blank w-full"></span>
+        </div>
+      </div>
+      <div class="sig-block">
+        <h3>Наниматель</h3>
+        <div class="row">
+          <span class="label">ФИО</span>
+          <span class="blank w-full"></span>
+        </div>
+        <div class="row">
+          <span class="label">Паспорт</span>
+          <span class="blank w-full"></span>
+          <span class="blank w-full"></span>
+        </div>
+        <div class="row">
+          <span class="label">Адрес регистрации</span>
+          <span class="blank w-full"></span>
+          <span class="blank w-full"></span>
+        </div>
+        <div class="row">
+          <span class="label">Телефон</span>
+          <span class="blank w-full"></span>
+        </div>
+        <div class="row">
+          <span class="label">Подпись / дата</span>
+          <span class="blank w-full"></span>
+        </div>
+      </div>
+    </div>
+
+    <h2 style="page-break-before: always;">Приложение № 1. Акт приёма-передачи</h2>
+    <p class="no-indent">
+      к Договору найма жилого помещения от
+      «<span class="blank w-sm"></span>»
+      <span class="blank w-md"></span>
+      20<span class="blank w-sm"></span> г.
+    </p>
+    <p>
+      Наймодатель передал, а Наниматель принял жилое помещение по адресу:
+      <span class="blank w-full"></span>
+    </p>
+    <p class="no-indent"><strong>Показания приборов учёта на дату передачи:</strong></p>
+    <div class="utils">
+      <div>Электроэнергия: <span class="blank w-lg"></span></div>
+      <div>Холодная вода: <span class="blank w-lg"></span></div>
+      <div>Горячая вода: <span class="blank w-lg"></span></div>
+      <div>Газ: <span class="blank w-lg"></span></div>
+    </div>
+    <p class="no-indent"><strong>Передаваемое имущество (мебель, техника, иное):</strong></p>
+    <div class="fill-lines">
+      <span class="blank w-full"></span>
+      <span class="blank w-full"></span>
+      <span class="blank w-full"></span>
+      <span class="blank w-full"></span>
+      <span class="blank w-full"></span>
+      <span class="blank w-full"></span>
+      <span class="blank w-full"></span>
+      <span class="blank w-full"></span>
+    </div>
+    <p>
+      Состояние Помещения на момент передачи:
+      <span class="blank w-full"></span>
+      <span class="blank w-full"></span>
+    </p>
+    <p>
+      Количество комплектов ключей:
+      <span class="blank w-md"></span>
+    </p>
+    <p>
+      Претензии Нанимателя к состоянию Помещения / имущества:
+      <span class="blank w-full"></span>
+      <span class="blank w-full"></span>
+      (при отсутствии — «претензий не имею»).
+    </p>
+    <div class="sig-grid">
+      <div class="sig-block">
+        <h3>Наймодатель</h3>
+        <div class="row">
+          <span class="label">Подпись / расшифровка</span>
+          <span class="blank w-full"></span>
+        </div>
+      </div>
+      <div class="sig-block">
+        <h3>Наниматель</h3>
+        <div class="row">
+          <span class="label">Подпись / расшифровка</span>
+          <span class="blank w-full"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
